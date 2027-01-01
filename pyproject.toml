@@ -8,7 +8,7 @@ license = { text = "MIT" }
 authors = [{ name = "Leonardo Ferolla", email = "leoferolive@gmail.com" }]
 dependencies = [
     "fastapi>=0.115",
-    "uvicorn[standard]>=0.32",
+    "uvicorn[standard]>=0.58.0",
     "litellm>=1.52",
     "aiosqlite>=0.20",
     "slowapi>=0.1.9",
