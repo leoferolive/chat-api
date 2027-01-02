@@ -7,9 +7,9 @@ requires-python = ">=3.12,<3.13"
 license = { text = "MIT" }
 authors = [{ name = "Leonardo Ferolla", email = "leoferolive@gmail.com" }]
 dependencies = [
-    "fastapi>=0.168.3",
+    "fastapi>=0.170.3",
     "uvicorn[standard]>=0.58.0",
-    "litellm>=1.114.2",
+    "litellm>=1.115.1",
     "aiosqlite>=0.20",
     "slowapi>=0.1.10",
     "sse-starlette>=4.0.1",
